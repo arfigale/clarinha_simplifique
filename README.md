@@ -8,6 +8,8 @@ A CLARA revisa, reescreve e ensina textos jurídicos e administrativos em lingua
 - Lei nº 15.263/2025 (Política Nacional de Linguagem Simples);
 - Manual de Linguagem Simples da Câmara dos Deputados (2024).
 
+**Para instalar, aprender a pedir ou usar em outra IA, veja o guia [COMO-USAR.md](COMO-USAR.md).**
+
 ## Conteúdo
 
 ```
