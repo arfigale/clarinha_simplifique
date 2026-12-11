@@ -22,3 +22,11 @@ clara-linguagem-simples/
 ## Como instalar
 
 Copie a pasta `clara-linguagem-simples` para a pasta de skills do Claude (por exemplo, `~/.claude/skills/`) ou envie-a compactada (.zip) em Configurações > Skills no Claude.ai.
+
+## Windows: caminhos longos
+
+Os caminhos dentro do repositório são curtos (no máximo 56 caracteres). Ainda assim, se a pasta onde você clonar tiver um caminho muito longo e o git mostrar o erro "Filename too long", rode uma vez:
+
+```
+git config --global core.longpaths true
+```

@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: parecer
+expected_outcome: |
+  A resposta traz o texto original (Antes), a reescrita (Depois) e a explicação das mudanças. A conclusão (prorrogação possível) aparece no início, as frases são curtas, e todos os dados jurídicos são preservados: Contrato nº 045/2023, Alfa Serviços Ltda., 15/03/2027, fls. 112/130, art. 107 da Lei 14.133/2021, 12 meses e a condição de habilitação.
