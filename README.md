@@ -30,3 +30,9 @@ Os caminhos dentro do repositório são curtos (no máximo 56 caracteres). Ainda
 ```
 git config --global core.longpaths true
 ```
+
+## Licença
+
+Distribuída sob a licença MIT (veja o arquivo `LICENSE`). Você pode usar, adaptar e redistribuir a skill, desde que mantenha o aviso de autoria e a licença.
+
+Os textos das normas resumidas em `references/fontes.md` (Lei nº 15.263/2025 e Resolução PGE/MS nº 445/2024) são de domínio público (Lei nº 9.610/1998, art. 8º, IV) e não são cobertos por esta licença. O Manual de Linguagem Simples da Câmara dos Deputados é citado apenas por paráfrase, com indicação da fonte.
