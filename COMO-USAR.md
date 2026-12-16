@@ -34,19 +34,33 @@ Funciona nos planos pagos do Claude (Pro, Max, Team ou Enterprise). Com a skill 
 1. Abra https://github.com/arfigale/clarinha_simplifique.
 2. Clique no botão verde **Code** e depois em **Download ZIP**.
 3. Descompacte o arquivo baixado.
-4. Compacte de novo **só a pasta `clara-linguagem-simples`** (botão direito > Enviar para > Pasta compactada).
+4. Abra a pasta `skills` e compacte de novo **só a pasta `clara-linguagem-simples`** (botão direito > Enviar para > Pasta compactada).
 5. No Claude.ai, vá em **Configurações > Recursos (Capabilities)**. Confirme que a execução de código está ligada.
 6. Na seção **Skills**, clique em **Enviar skill** e escolha o .zip da pasta `clara-linguagem-simples`.
 7. Ative a skill.
 
 Os nomes dos menus podem mudar um pouco conforme a versão do Claude. Em contas corporativas, o administrador pode precisar liberar o envio de skills.
 
-### Opção B – Claude Code (para quem usa o terminal)
+### Opção B – Claude Code ou aplicativo Claude para computador (plugin)
 
-Copie a pasta `clara-linguagem-simples` para a pasta de skills do seu usuário:
+A CLARA também é um plugin. No Claude Code, digite:
 
-- Windows: `C:\Users\SEU_USUARIO\.claude\skills\`
-- Mac ou Linux: `~/.claude/skills/`
+```
+/plugin install clarinha --marketplace arfigale/clarinha_simplifique
+```
+
+Se aparecer erro, sua versão é mais antiga. Use estes dois comandos:
+
+```
+/plugin marketplace add arfigale/clarinha_simplifique
+/plugin install clarinha@clarinha-simplifique
+```
+
+Depois, abra uma nova sessão. Quando a skill for atualizada no GitHub, quem instalou pelo plugin recebe a nova versão sem reinstalar.
+
+Se a sua organização usa Claude Team ou Enterprise, o administrador pode cadastrar este repositório no catálogo de plugins da organização. Assim, todos instalam com um clique.
+
+Para instalar sem plugin, copie a pasta `skills/clara-linguagem-simples` para `C:\Users\SEU_USUARIO\.claude\skills\` (Windows) ou `~/.claude/skills/` (Mac e Linux).
 
 ### Opção C – Outras IAs (ChatGPT, Gemini, Copilot)
 

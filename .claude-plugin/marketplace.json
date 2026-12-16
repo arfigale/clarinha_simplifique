@@ -1,0 +1,20 @@
+{
+  "name": "clarinha-simplifique",
+  "owner": {
+    "name": "arfigale",
+    "url": "https://github.com/arfigale"
+  },
+  "metadata": {
+    "description": "Plugins de linguagem simples do Projeto Simplifique (PGE-MS)."
+  },
+  "plugins": [
+    {
+      "name": "clarinha",
+      "source": "./",
+      "description": "CLARA, assistente de Linguagem Simples da PGE-MS: reescreve e ensina textos jurídicos em linguagem simples, sem mudar o conteúdo jurídico.",
+      "version": "1.0.0",
+      "license": "MIT",
+      "category": "productivity"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "clarinha",
+  "version": "1.0.0",
+  "description": "CLARA, assistente de Linguagem Simples da PGE-MS (Projeto Simplifique): revisa, reescreve e ensina textos jurídicos e administrativos em linguagem simples, sem mudar o conteúdo jurídico.",
+  "author": {
+    "name": "arfigale",
+    "url": "https://github.com/arfigale"
+  },
+  "homepage": "https://github.com/arfigale/clarinha_simplifique",
+  "repository": "https://github.com/arfigale/clarinha_simplifique",
+  "license": "MIT",
+  "keywords": ["linguagem simples", "pge-ms", "simplifique", "juridico", "redacao"]
+}
