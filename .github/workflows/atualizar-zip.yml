@@ -1,0 +1,38 @@
+# Refaz o arquivo clara-linguagem-simples.zip (usado no Claude.ai)
+# sempre que a skill muda na branch main, e troca o arquivo na versão
+# mais recente publicada no GitHub. Assim, o link
+# releases/latest/download/clara-linguagem-simples.zip fica sempre atualizado.
+name: Atualizar o .zip da skill
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "skills/clara-linguagem-simples/**"
+      - "!skills/clara-linguagem-simples/evals/**"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  zip:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Montar o .zip (sem a pasta de testes)
+        run: |
+          cd skills
+          zip -r ../clara-linguagem-simples.zip clara-linguagem-simples \
+            -x "clara-linguagem-simples/evals/*" "*/__pycache__/*"
+          cd ..
+          unzip -l clara-linguagem-simples.zip
+
+      - name: Trocar o arquivo na versão mais recente
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TAG=$(gh release view --json tagName --jq .tagName)
+          gh release upload "$TAG" clara-linguagem-simples.zip --clobber
+          echo "Arquivo atualizado na versão $TAG"
